@@ -1,733 +1,180 @@
 <!DOCTYPE html>
 <html lang="es">
-
 <head>
-    <meta charset="UTF-8">
-
-    <meta
-        name="viewport"
-        content="width=device-width, initial-scale=1.0"
-    >
-
-    <title>
-        Evaluador de Construcciones y Escenarios RETIE
-    </title>
-
-    <link
-        rel="stylesheet"
-        href="style.css"
-    >
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Evaluador de Construcciones y Escenarios RETIE</title>
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-
-    <!-- ENCABEZADO -->
-
-    <header class="main-header">
-
-        <div
-            class="tower-symbol"
-            aria-hidden="true"
-        >
-            ⚡
-        </div>
-
-        <div class="header-content">
-
-            <p class="header-label">
-                HERRAMIENTA DE EVALUACIÓN PREDIAL - ESCENARIOS
-            </p>
-
-            <h1>
-                Evaluador de Construcciones
-                <span>y Escenarios RETIE</span>
-            </h1>
-
-            <p class="header-description">
-                Herramienta para la evaluación de construcciones según su escenario para las
-                líneas de transmisión de ISA Energía.
-            </p>
-
-        </div>
-
-        <blockquote class="header-quote">
-            Elaborado por IGGA Predial
-        </blockquote>
-
-    </header>
-
-
-    <!-- MENSAJE INFORMATIVO -->
-
-    <section class="information-banner">
-
-        <div
-            class="information-icon"
-            aria-hidden="true"
-        >
-            i
-        </div>
-
-        <p>
-            Complete la información requerida y haga clic en
-            <strong>Calcular</strong> para obtener el escenario
-            y la gestión a seguir.
-        </p>
-
-    </section>
-
-
-    <!-- CONTENIDO PRINCIPAL -->
-
-    <main class="application-layout">
-
-
-        <!-- FORMULARIO -->
-
-        <section class="form-grid">
-
-
-            <!-- 1. CARACTERIZACIÓN -->
-
-            <article class="card">
-
-                <header class="card-header">
-
-                    <div
-                        class="card-icon"
-                        aria-hidden="true"
-                    >
-                        ⌂
-                    </div>
-
-                    <div>
-                        <h2>
-                            <span>1.</span>
-                            Caracterización
-                        </h2>
-
-                        <p>
-                            Información básica de la construcción
-                        </p>
-                    </div>
-
-                </header>
-
-                <div class="card-body">
-
-                    <div class="field field-full">
-
-                        <label for="tipoConstruccion">
-                            Tipo de Construcción
-                            <span class="required">*</span>
-                        </label>
-
-                        <select
-                            id="tipoConstruccion"
-                            required
-                        >
-                            <option value="ESTRUCTURA">
-                                Estructura
-                            </option>
-
-                            <option value="EDIFICACION">
-                                Edificación
-                            </option>
-                        </select>
-
-                    </div>
-
-
-                    <div class="field field-full">
-
-                        <label for="uso">
-                            Uso
-                            <span class="required">*</span>
-                        </label>
-
-                        <select
-                            id="uso"
-                            required
-                        >
-                            <option value="">Seleccione...</option>
-                            <option>Beneficiaderos</option>
-                            <option>Bodega de Almacenamiento</option>
-                            <option>Bodega Económica</option>
-                            <option>Cancha de futbol</option>
-                            <option>Cancha Multifuncional (placa concreto)</option>
-                            <option>Casetas</option>
-                            <option>Cementerios</option>
-                            <option>Centro Comercial Grande</option>
-                            <option>Centro Comercial Mediano</option>
-                            <option>Centro Comercial Pequeño</option>
-                            <option>Cerchas</option>
-                            <option>Cerramientos</option>
-                            <option>Clínica, Hospital, Centro Médico Grande</option>
-                            <option>Club Mayor Extensión (sede administrativa)</option>
-                            <option>Clubes Pequeños</option>
-                            <option>Cochera, Marraner, Porqueriza Tecnificada</option>
-                            <option>Cochera, Marranera, Porqueriza Sencilla</option>
-                            <option>Coliseos</option>
-                            <option>Columnas</option>
-                            <option>Comercio en Corredor Comercial</option>
-                            <option>Comercio Puntual</option>
-                            <option>Conteiner</option>
-                            <option>Corrales</option>
-                            <option>Depósitos de Almacenamiento</option>
-                            <option>Edificio de Parqueo</option>
-                            <option>Embarcaderos</option>
-                            <option>Enramadas, Cobertizos, Cayenes</option>
-                            <option>Escuelas, Colegios y Universidades</option>
-                            <option>Establo, Pesebrera, Caballeriza Sencilla</option>
-                            <option>Establo, Pesebrera, Caballeriza Tecnificada</option>
-                            <option>Estación de Servicio</option>
-                            <option>Estructura Movible</option>
-                            <option>Gallineros</option>
-                            <option>Galpones</option>
-                            <option>Gran almacen (antes bodega comercial)</option>
-                            <option>Hornos de Ladrillo</option>
-                            <option>Hoteles</option>
-                            <option>Iglesias</option>
-                            <option>Industria</option>
-                            <option>Instalaciones Militares</option>
-                            <option>Invernaderos</option>
-                            <option>Jagüey</option>
-                            <option>Kioscos</option>
-                            <option>Marcos</option>
-                            <option>Marquesinas</option>
-                            <option>Molinos</option>
-                            <option>Moteles, Amoblados y Residencias</option>
-                            <option>Muros</option>
-                            <option>Museos</option>
-                            <option>Oficinas-Consultorios (propiedad particular)</option>
-                            <option>Oficinas-Consultorios-dotacional oficial</option>
-                            <option>Parque Industrial</option>
-                            <option>Parqueo al aire libre</option>
-                            <option>Parques de Diversión</option>
-                            <option>Pérgolas</option>
-                            <option>Pilares</option>
-                            <option>Piscinas</option>
-                            <option>Pistas automotores</option>
-                            <option>Placas</option>
-                            <option>Plazas de Mercado</option>
-                            <option>Portones</option>
-                            <option>Pozos</option>
-                            <option>Proceso constructivo</option>
-                            <option>Puentes</option>
-                            <option>Recreacional privado</option>
-                            <option>Recreacional público</option>
-                            <option>Restaurantes</option>
-                            <option>Secaderos</option>
-                            <option>Silos</option>
-                            <option>Taller al aire libre</option>
-                            <option>Tanques</option>
-                            <option>Teatros y Cinemas</option>
-                            <option>Tolvas</option>
-                            <option>Trapiches</option>
-                            <option>Vallas</option>
-                            <option>Vigas</option>
-                            <option>Vivienda Lujosa</option>
-                            <option>Vivienda Normal hasta 3 pisos</option>
-                            <option>Vivienda Típica 1 piso</option>
-                            <option>Vivienda Sencilla 1 piso</option>
-                        </select>
-
-                    </div>
-
-                </div>
-
-            </article>
-
-
-            <!-- 2. DISTANCIAS -->
-
-            <article class="card">
-
-                <header class="card-header">
-
-                    <div
-                        class="card-icon"
-                        aria-hidden="true"
-                    >
-                        ↕
-                    </div>
-
-                    <div>
-                        <h2>
-                            <span>2.</span>
-                            Distancias
-                        </h2>
-
-                        <p>
-                            Relación con la infraestructura eléctrica
-                        </p>
-                    </div>
-
-                </header>
-
-                <div class="card-body card-body-grid">
-
-                    <div class="field">
-
-                        <label for="tension">
-                            Nivel de Tensión
-                            <span class="required">*</span>
-                        </label>
-
-                        <select
-                            id="tension"
-                            required
-                        >
-                            <option value="">Seleccione...</option>
-                            <option value="230">230 kV</option>
-                            <option value="500">500 kV</option>
-                            <option value="500D">500 kV Danubio</option>
-                        </select>
-
-                    </div>
-
-
-                    <div class="field">
-
-                        <label for="distanciaEje">
-                            Distancia al Eje (m)
-                            <span class="required">*</span>
-                        </label>
-
-                        <input
-                            type="number"
-                            id="distanciaEje"
-                            min="0"
-                            step="0.01"
-                            required
-                        >
-
-                    </div>
-
-
-                    <div class="field">
-
-                        <label for="areaTotal">
-                            Área Total (m²)
-                        </label>
-
-                        <input
-                            type="number"
-                            id="areaTotal"
-                            min="0"
-                            step="0.01"
-                            placeholder="Opcional"
-                        >
-
-                    </div>
-
-
-                    <div class="field">
-
-                        <label for="areaAfectada">
-                            Área Afectada (m²)
-                        </label>
-
-                        <input
-                            type="number"
-                            id="areaAfectada"
-                            min="0"
-                            step="0.01"
-                            placeholder="Opcional"
-                        >
-
-                    </div>
-
-                </div>
-
-            </article>
-
-
-            <!-- 3. EVALUACIÓN DE PERSONAS -->
-
-            <article class="card">
-
-                <header class="card-header">
-
-                    <div
-                        class="card-icon"
-                        aria-hidden="true"
-                    >
-                        ●●
-                    </div>
-
-                    <div>
-                        <h2>
-                            <span>3.</span>
-                            Evaluación de Personas
-                        </h2>
-
-                        <p>
-                            Condiciones para albergar personas
-                        </p>
-                    </div>
-
-                </header>
-
-                <div class="card-body card-body-grid">
-
-                    <div class="field">
-
-                        <label for="albergaPersonas">
-                            Alberga Personas
-                            <span class="required">*</span>
-                        </label>
-
-                        <select
-                            id="albergaPersonas"
-                            required
-                        >
-                            <option value="">Seleccione...</option>
-                            <option value="SI">Sí</option>
-                            <option value="NO">No</option>
-                        </select>
-
-                    </div>
-
-
-                    <div class="field">
-
-                        <label for="estructuraSegura">
-                            Estructura Segura
-                            <span class="required">*</span>
-                        </label>
-
-                        <select
-                            id="estructuraSegura"
-                            required
-                        >
-                            <option value="">Seleccione...</option>
-                            <option value="SI">Sí</option>
-                            <option value="NO">No</option>
-                        </select>
-
-                    </div>
-
-
-                    <div class="field">
-
-                        <label for="serviciosBasicos">
-                            Servicios Básicos
-                            <span class="required">*</span>
-                        </label>
-
-                        <select
-                            id="serviciosBasicos"
-                            required
-                        >
-                            <option value="">Seleccione...</option>
-                            <option value="SI">Sí</option>
-                            <option value="NO">No</option>
-                        </select>
-
-                    </div>
-
-
-                    <div class="field">
-
-                        <label for="espaciosSuficientes">
-                            Espacios Suficientes
-                            <span class="required">*</span>
-                        </label>
-
-                        <select
-                            id="espaciosSuficientes"
-                            required
-                        >
-                            <option value="">Seleccione...</option>
-                            <option value="SI">Sí</option>
-                            <option value="NO">No</option>
-                        </select>
-
-                    </div>
-
-                </div>
-
-            </article>
-
-
-            <!-- 4. EVALUACIÓN DE ANIMALES -->
-
-            <article class="card">
-
-                <header class="card-header">
-
-                    <div
-                        class="card-icon animal-icon"
-                        aria-hidden="true"
-                    >
-                        ◆
-                    </div>
-
-                    <div>
-                        <h2>
-                            <span>4.</span>
-                            Evaluación de Animales
-                        </h2>
-
-                        <p>
-                            Condiciones para albergar animales
-                        </p>
-                    </div>
-
-                </header>
-
-                <div class="card-body">
-
-                    <div class="field field-full">
-
-                        <label for="usoAnimales">
-                            Uso Animales
-                            <span class="required">*</span>
-                        </label>
-
-                        <select
-                            id="usoAnimales"
-                            required
-                        >
-                            <option value="">Seleccione...</option>
-                            <option value="SI">Sí</option>
-                            <option value="NO">No</option>
-                        </select>
-
-                    </div>
-
-
-                    <div class="field field-full">
-
-                        <label for="tipoAnimal">
-                            Tipo Animal
-                        </label>
-
-                        <select id="tipoAnimal">
-                            <option value="NO_APLICA">No aplica</option>
-                            <option value="BOVINOS">Bovinos</option>
-                            <option value="EQUINOS">Equinos</option>
-                            <option value="PORCINOS">Porcinos</option>
-                            <option value="AVES">Aves</option>
-                            <option value="CAPRINOS">Caprinos</option>
-                        </select>
-
-                    </div>
-
-
-                    <button
-                        id="calcularButton"
-                        type="button"
-                    >
-                        <span aria-hidden="true">▦</span>
-                        Calcular
-                    </button>
-
-                </div>
-
-            </article>
-
-        </section>
-
-
-        <!-- 5. RESULTADOS -->
-
-        <aside class="results-column">
-
-            <article class="results-card">
-
-                <header class="results-main-header">
-
-                    <div
-                        class="results-main-icon"
-                        aria-hidden="true"
-                    >
-                        ▥
-                    </div>
-
-                    <div>
-                        <h2>
-                            <span>5.</span>
-                            Resultados
-                        </h2>
-
-                        <p>
-                            Evaluación y escenario final
-                        </p>
-                    </div>
-
-                </header>
-
-
-                <section class="result-section">
-
-                    <h3>
-                        <span aria-hidden="true">↔</span>
-                        Distancias
-                    </h3>
-
-                    <div class="result-row">
-                        <span>Distancia mínima:</span>
-
-                        <strong id="distanciaMinima">
-                            -
-                        </strong>
-                    </div>
-
-                    <div class="result-row">
-                        <span>Cumple distancia:</span>
-
-                        <strong id="cumpleDistancia">
-                            -
-                        </strong>
-                    </div>
-
-                </section>
-
-
-                <section class="result-section">
-
-                    <h3>
-                        <span aria-hidden="true">●</span>
-                        Albergue de personas
-                    </h3>
-
-                    <div class="result-row">
-                        <span>Puede albergar personas:</span>
-
-                        <strong id="puedeAlbergarPersonas">
-                            -
-                        </strong>
-                    </div>
-
-                    <div class="result-row">
-                        <span>Condición de albergue:</span>
-
-                        <strong id="condicionAlbergue">
-                            -
-                        </strong>
-                    </div>
-
-                </section>
-
-
-                <section class="result-section">
-
-                    <h3>
-                        <span aria-hidden="true">◆</span>
-                        Albergue de animales
-                    </h3>
-
-                    <div class="result-row">
-                        <span>Puede albergar animales:</span>
-
-                        <strong id="puedeAlbergarAnimales">
-                            -
-                        </strong>
-                    </div>
-
-                    <div class="result-row">
-                        <span>Albergue final:</span>
-
-                        <strong id="albergueFinal">
-                            -
-                        </strong>
-                    </div>
-
-                </section>
-
-
-                <section class="result-section">
-
-                    <h3>
-                        <span aria-hidden="true">▣</span>
-                        Conclusión
-                    </h3>
-
-                    <div class="result-row scenario-row">
-                        <span>Escenario:</span>
-
-                        <strong id="escenario">
-                            -
-                        </strong>
-                    </div>
-
-                    <div class="result-row management-row">
-                        <span>Gestión a seguir:</span>
-
-                        <strong id="gestion">
-                            -
-                        </strong>
-                    </div>
-
-                </section>
-
-
-                <blockquote class="results-quote">
-
-                    <span aria-hidden="true"></span>
-
-            
-                        
-                        <strong></strong>
-                    </p>
-
-                </blockquote>
-
-            </article>
-
-        </aside>
-
-    </main>
-
-
-    <!-- NOTA METODOLÓGICA -->
-
-    <section class="methodology-note">
-
-        <div
-            class="methodology-icon"
-            aria-hidden="true"
-        >
-            !
-        </div>
-
-        <div>
-            <h2>Importante</h2>
-
-            <p>
-                Los resultados se basan en los criterios de evaluación
-                definidos en el formato metodológico y en las reglas
-                institucionales validadas.
-            </p>
-        </div>
-
-    </section>
-
-
-    <!-- PIE DE PÁGINA -->
-
-    <footer class="main-footer">
-
-        <div>
-            Metodología de escenarios para construcciones O&M
-            <span>|</span>
-            Versión 1.0
-        </div>
-
-        <div>
-            ISA ENERGÍA
-            <span>|</span>
-            IGGA PREDIAL
-            <span>|</span>
-        </div>
-
-    </footer>
-
-
-    <script src="app.js"></script>
-
+  <header class="main-header">
+    <div class="tower-symbol" aria-hidden="true">⚡</div>
+    <div class="header-content"><p class="header-label">HERRAMIENTA DE EVALUACIÓN PREDIAL</p><h1>Evaluador de Construcciones <span>y Escenarios RETIE</span></h1><p class="header-description">Evaluación de construcciones en zonas de influencia de líneas de transmisión.</p></div>
+    <div class="header-quote">Elaborado por IGGA Predial</div>
+  </header>
+  <section class="information-banner"><span class="information-icon" aria-hidden="true">i</span><p>Complete los campos obligatorios marcados con <strong>*</strong> y seleccione <strong>Calcular evaluación</strong> para obtener el escenario y la gestión a seguir.</p></section>
+  <main class="application-layout">
+    <form id="evaluationForm" class="form-grid" novalidate>
+      <article class="card"><div class="card-header"><span class="card-number">01</span><div><h2>Identificación del Aviso</h2><p>Datos informativos de referencia</p></div></div><div class="card-body"><div class="fields two">
+<div class="field"><label for="aviso">Aviso <span class="required">*</span></label><input id="aviso" type="text" inputmode="numeric" pattern="[0-9]+" maxlength="20" autocomplete="off" required aria-describedby="avisoHelp"><small id="avisoHelp">Solo números enteros.</small></div>
+<div class="field"><label for="linea">Línea <span class="required">*</span></label><select id="linea" required><option value="">Seleccione...</option>              <option value="LSIEPURN2301">LSIEPURN2301</option>
+              <option value="ANTICERR5002">ANTICERR5002</option>
+              <option value="PRIMSCAR5001">PRIMSCAR5001</option>
+              <option value="ASURSCAR2301">ASURSCAR2301</option>
+              <option value="JAGUMALE2301">JAGUMALE2301</option>
+              <option value="MIRASMED0441">MIRASMED0441</option>
+              <option value="ASURESME2301">ASURESME2301</option>
+              <option value="ANTICERR5001">ANTICERR5001</option>
+              <option value="CHINMRIA2301">CHINMRIA2301</option>
+              <option value="ESMESCAR2301">ESMESCAR2301</option>
+              <option value="CERRPRIM5001">CERRPRIM5001</option>
+              <option value="ANTIHELI5001">ANTIHELI5001</option>
+              <option value="CHINSABA5001">CHINSABA5001</option>
+              <option value="MRIAURAB2301">MRIAURAB2301</option>
+              <option value="CERRPORC5001">CERRPORC5001</option>
+              <option value="GTPEVARI2301">GTPEVARI2301</option>
+              <option value="CERRGECE1101">CERRGECE1101</option>
+              <option value="GTPESCAR2302">GTPESCAR2302</option>
+              <option value="CERRCHIN5002">CERRCHIN5002</option>
+              <option value="ANCOHELI2302">ANCOHELI2302</option>
+              <option value="CHINSABA5002">CHINSABA5002</option>
+              <option value="ANTIPORC5001">ANTIPORC5001</option>
+              <option value="BOLISABA5001">BOLISABA5001</option>
+              <option value="CCOLSABA2201">CCOLSABA2201</option>
+              <option value="CERRURRA2302">CERRURRA2302</option>
+              <option value="LVIRSCAR5001">LVIRSCAR5001</option>
+              <option value="CHINCOPE5001">CHINCOPE5001</option>
+              <option value="CERRSAHA5001">CERRSAHA5001</option>
+              <option value="CERRCHIN5003">CERRCHIN5003</option>
+              <option value="PURNSCAR2301">PURNSCAR2301</option>
+              <option value="PORCSOGA5001">PORCSOGA5001</option>
+              <option value="BOLISABA2202">BOLISABA2202</option>
+              <option value="BOLICOPE5001">BOLICOPE5001</option>
+              <option value="LSIESCAR2301">LSIESCAR2301</option>
+              <option value="BOLIEBOS2201">BOLIEBOS2201</option>
+              <option value="PORCSCAR5001">PORCSCAR5001</option>
+              <option value="URABURRA2301">URABURRA2301</option>
+              <option value="GTPEJAGU2301">GTPEJAGU2301</option>
+              <option value="PLAYPRIM2301">PLAYPRIM2301</option>
+              <option value="CERRURRA2301">CERRURRA2301</option>
+              <option value="BOLITCAR2201">BOLITCAR2201</option>
+              <option value="CCOLTFLO2201">CCOLTFLO2201</option>
+              <option value="CMAQJAGU2301">CMAQJAGU2301</option>
+              <option value="GTPEJAGU2302">GTPEJAGU2302</option>
+              <option value="MALEPRIM2301">MALEPRIM2301</option>
+              <option value="CHINSAHA5001">CHINSAHA5001</option>
+              <option value="COPEVALL2202">COPEVALL2202</option></select></div>
+<div class="field"><label for="zona">Zona <span class="required">*</span></label><select id="zona" required><option value="">Seleccione...</option><option value="Noroccidente">Noroccidente</option><option value="Antioquia">Antioquia</option></select></div>
+<div class="field"><label for="torre">Torre <span class="required">*</span></label><input id="torre" type="text" maxlength="50" autocomplete="off" required></div>
+</div></div></article>
+      <article class="card"><div class="card-header"><span class="card-number">02</span><div><h2>Caracterización</h2><p>Información básica de la construcción</p></div></div><div class="card-body"><div class="fields"><div class="field"><label for="tipoConstruccion">Tipo de Construcción <span class="required">*</span></label><select id="tipoConstruccion" required><option value="">Seleccione...</option>              <option value="ESTRUCTURA">Estructura</option>
+              <option value="EDIFICACION">Edificación</option></select></div><div class="field"><label for="uso">Uso <span class="required">*</span></label><select id="uso" required><option value="">Seleccione...</option>              <option value="Beneficiaderos">Beneficiaderos</option>
+              <option value="Bodega de Almacenamiento">Bodega de Almacenamiento</option>
+              <option value="Bodega Económica">Bodega Económica</option>
+              <option value="Cancha de futbol">Cancha de futbol</option>
+              <option value="Cancha Multifuncional (placa concreto)">Cancha Multifuncional (placa concreto)</option>
+              <option value="Casetas">Casetas</option>
+              <option value="Cementerios">Cementerios</option>
+              <option value="Centro Comercial Grande">Centro Comercial Grande</option>
+              <option value="Centro Comercial Mediano">Centro Comercial Mediano</option>
+              <option value="Centro Comercial Pequeño">Centro Comercial Pequeño</option>
+              <option value="Cerchas">Cerchas</option>
+              <option value="Cerramientos">Cerramientos</option>
+              <option value="Clínica, Hospital, Centro Médico Grande">Clínica, Hospital, Centro Médico Grande</option>
+              <option value="Club Mayor Extensión (sede administrativa)">Club Mayor Extensión (sede administrativa)</option>
+              <option value="Clubes Pequeños">Clubes Pequeños</option>
+              <option value="Cochera, Marraner, Porqueriza Tecnificada">Cochera, Marraner, Porqueriza Tecnificada</option>
+              <option value="Cochera, Marranera, Porqueriza Sencilla">Cochera, Marranera, Porqueriza Sencilla</option>
+              <option value="Coliseos">Coliseos</option>
+              <option value="Columnas">Columnas</option>
+              <option value="Comercio en Corredor Comercial">Comercio en Corredor Comercial</option>
+              <option value="Comercio Puntual">Comercio Puntual</option>
+              <option value="Conteiner">Conteiner</option>
+              <option value="Corrales">Corrales</option>
+              <option value="Depósitos de Almacenamiento">Depósitos de Almacenamiento</option>
+              <option value="Edificio de Parqueo">Edificio de Parqueo</option>
+              <option value="Embarcaderos">Embarcaderos</option>
+              <option value="Enramadas, Cobertizos, Cayenes">Enramadas, Cobertizos, Cayenes</option>
+              <option value="Escuelas, Colegios y Universidades">Escuelas, Colegios y Universidades</option>
+              <option value="Establo, Pesebrera, Caballeriza Sencilla">Establo, Pesebrera, Caballeriza Sencilla</option>
+              <option value="Establo, Pesebrera, Caballeriza Tecnificada">Establo, Pesebrera, Caballeriza Tecnificada</option>
+              <option value="Estación de Servicio">Estación de Servicio</option>
+              <option value="Estructura Movible">Estructura Movible</option>
+              <option value="Gallineros">Gallineros</option>
+              <option value="Galpones">Galpones</option>
+              <option value="Gran almacen (antes bodega comercial)">Gran almacen (antes bodega comercial)</option>
+              <option value="Hornos de Ladrillo">Hornos de Ladrillo</option>
+              <option value="Hoteles">Hoteles</option>
+              <option value="Iglesias">Iglesias</option>
+              <option value="Industria">Industria</option>
+              <option value="Instalaciones Militares">Instalaciones Militares</option>
+              <option value="Invernaderos">Invernaderos</option>
+              <option value="Jagüey">Jagüey</option>
+              <option value="Kioscos">Kioscos</option>
+              <option value="Marcos">Marcos</option>
+              <option value="Marquesinas">Marquesinas</option>
+              <option value="Molinos">Molinos</option>
+              <option value="Moteles, Amoblados y Residencias">Moteles, Amoblados y Residencias</option>
+              <option value="Muros">Muros</option>
+              <option value="Museos">Museos</option>
+              <option value="Oficinas-Consultorios (propiedad particular)">Oficinas-Consultorios (propiedad particular)</option>
+              <option value="Oficinas-Consultorios-dotacional oficial">Oficinas-Consultorios-dotacional oficial</option>
+              <option value="Parque Industrial">Parque Industrial</option>
+              <option value="Parqueo al aire libre">Parqueo al aire libre</option>
+              <option value="Parques de Diversión">Parques de Diversión</option>
+              <option value="Pérgolas">Pérgolas</option>
+              <option value="Pilares">Pilares</option>
+              <option value="Piscinas">Piscinas</option>
+              <option value="Pistas automotores">Pistas automotores</option>
+              <option value="Placas">Placas</option>
+              <option value="Plazas de Mercado">Plazas de Mercado</option>
+              <option value="Portones">Portones</option>
+              <option value="Pozos">Pozos</option>
+              <option value="Proceso constructivo">Proceso constructivo</option>
+              <option value="Puentes">Puentes</option>
+              <option value="Recreacional privado">Recreacional privado</option>
+              <option value="Recreacional público">Recreacional público</option>
+              <option value="Restaurantes">Restaurantes</option>
+              <option value="Secaderos">Secaderos</option>
+              <option value="Silos">Silos</option>
+              <option value="Taller al aire libre">Taller al aire libre</option>
+              <option value="Tanques">Tanques</option>
+              <option value="Teatros y Cinemas">Teatros y Cinemas</option>
+              <option value="Tolvas">Tolvas</option>
+              <option value="Trapiches">Trapiches</option>
+              <option value="Vallas">Vallas</option>
+              <option value="Vigas">Vigas</option>
+              <option value="Vivienda Lujosa">Vivienda Lujosa</option>
+              <option value="Vivienda Normal hasta 3 pisos">Vivienda Normal hasta 3 pisos</option>
+              <option value="Vivienda Típica 1 piso">Vivienda Típica 1 piso</option>
+              <option value="Vivienda Sencilla 1 piso">Vivienda Sencilla 1 piso</option></select></div></div></div></article>
+      <article class="card"><div class="card-header"><span class="card-number">03</span><div><h2>Distancias</h2><p>Relación con la infraestructura eléctrica</p></div></div><div class="card-body"><div class="fields two"><div class="field"><label for="tension">Nivel de Tensión <span class="required">*</span></label><select id="tension" required><option value="">Seleccione...</option>              <option value="230">230 kV</option>
+              <option value="500">500 kV</option>
+              <option value="500D">500 kV Danubio</option></select></div><div class="field"><label for="distanciaEje">Distancia al Eje (m) <span class="required">*</span></label><input id="distanciaEje" type="number" min="0" step="any" required></div><div class="field"><label for="areaTotal">Área Total (m²)</label><input id="areaTotal" type="number" min="0" step="any" placeholder="Opcional"></div><div class="field"><label for="areaAfectada">Área Afectada (m²)</label><input id="areaAfectada" type="number" min="0" step="any" placeholder="Opcional"></div></div></div></article>
+      <article class="card"><div class="card-header"><span class="card-number">04</span><div><h2>Evaluación de Personas</h2><p>Condiciones para albergar personas</p></div></div><div class="card-body"><div class="fields two"><div class="field"><label for="albergaPersonas">Alberga Personas <span class="required">*</span></label><select id="albergaPersonas" required><option value="">Seleccione...</option>              <option value="SI">Sí</option>
+              <option value="NO">No</option></select></div><div class="field"><label for="estructuraSegura">Estructura Segura <span class="required">*</span></label><select id="estructuraSegura" required><option value="">Seleccione...</option>              <option value="SI">Sí</option>
+              <option value="NO">No</option></select></div><div class="field"><label for="serviciosBasicos">Servicios Básicos <span class="required">*</span></label><select id="serviciosBasicos" required><option value="">Seleccione...</option>              <option value="SI">Sí</option>
+              <option value="NO">No</option></select></div><div class="field"><label for="espaciosSuficientes">Espacios Suficientes <span class="required">*</span></label><select id="espaciosSuficientes" required><option value="">Seleccione...</option>              <option value="SI">Sí</option>
+              <option value="NO">No</option></select></div></div></div></article>
+      <article class="card"><div class="card-header"><span class="card-number">05</span><div><h2>Evaluación de Animales</h2><p>Condiciones para albergar animales</p></div></div><div class="card-body"><div class="fields"><div class="field"><label for="usoAnimales">Uso Animales <span class="required">*</span></label><select id="usoAnimales" required><option value="">Seleccione...</option>              <option value="SI">Sí</option>
+              <option value="NO">No</option></select></div><div class="field"><label for="tipoAnimal">Tipo Animal</label><select id="tipoAnimal" ><option value="">Seleccione...</option>              <option value="NO_APLICA">No aplica</option>
+              <option value="BOVINOS">Bovinos</option>
+              <option value="EQUINOS">Equinos</option>
+              <option value="PORCINOS">Porcinos</option>
+              <option value="AVES">Aves</option>
+              <option value="CAPRINOS">Caprinos</option></select></div><button type="submit" id="calcularButton">Calcular evaluación</button></div></div></article>
+    </form>
+    <aside class="results-column" aria-label="Resultados de la evaluación">
+      <article class="results-card"><div class="results-main-header"><span class="card-number">06</span><div><h2>Resultados</h2><p>Identificación, evaluación y escenario final</p></div></div>
+      <section class="result-section"><h3>Identificación del Aviso</h3><div class="result-row"><span>Aviso</span><strong id="resultadoAviso">-</strong></div><div class="result-row"><span>Zona</span><strong id="resultadoZona">-</strong></div><div class="result-row"><span>Línea</span><strong id="resultadoLinea">-</strong></div><div class="result-row"><span>Torre</span><strong id="resultadoTorre">-</strong></div></section>
+      <section class="result-section"><h3>Distancias</h3><div class="result-row"><span>Distancia mínima</span><strong id="distanciaMinima">-</strong></div><div class="result-row"><span>Cumple distancia</span><strong id="cumpleDistancia">-</strong></div></section>
+      <section class="result-section"><h3>Albergue</h3><div class="result-row"><span>Puede albergar personas</span><strong id="puedeAlbergarPersonas">-</strong></div><div class="result-row"><span>Puede albergar animales</span><strong id="puedeAlbergarAnimales">-</strong></div><div class="result-row"><span>Albergue final</span><strong id="albergueFinal">-</strong></div><div class="result-row"><span>Condición de albergue</span><strong id="condicionAlbergue">-</strong></div></section>
+      <section class="result-section"><h3>Conclusión</h3><div class="result-row"><span>Escenario</span><strong id="escenario">-</strong></div><div class="result-row"><span>Gestión a seguir</span><strong id="gestion">-</strong></div></section>
+      <p class="results-note">Los datos de identificación no intervienen en la clasificación.</p></article>
+    </aside>
+  </main>
+  <section class="methodology-note"><span class="methodology-icon" aria-hidden="true">!</span><p>Los resultados se basan en las reglas metodológicas configuradas. Verifique la evaluación antes de utilizarla para decisiones de gestión.</p></section>
+  <footer class="main-footer"><span>Evaluador de Construcciones y Escenarios RETIE · Versión 1.1</span><span>Elaborado por IGGA Predial</span></footer>
+  <script src="app.js"></script>
 </body>
-
 </html>
